@@ -1,0 +1,16 @@
+{
+  "name": "Quiz Patente B",
+  "short_name": "Patente B",
+  "description": "Quiz ministeriali della patente B come flash card: swipe a destra per vero, a sinistra per falso.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f4f7",
+  "theme_color": "#1f4fd1",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
